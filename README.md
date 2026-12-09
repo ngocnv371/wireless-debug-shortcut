@@ -91,6 +91,19 @@ Which route was used is logged:
 adb logcat -s WirelessDebugShortcut
 ```
 
+## Store images
+
+`store/` holds the listing images, sized for Google Play:
+
+- `icon-512.png`: the 512x512 icon (full square; the store rounds it).
+- `feature-graphic-1024x500.png`, and `social-1200x630.png` for link previews.
+- `screenshots/phone-1..5-*.png`: five 1080x1920 phone screenshots with captions.
+- `raw/`: the plain 1080x1920 captures the screenshots are built from (MuMu, Android 15).
+
+`python store/make.py` draws them again with headless Edge after a caption or capture changes.
+The Wireless debugging capture shows the switch off; a capture with it on (pairing code and port
+visible) would sell slide 1 better.
+
 ## Status
 
 Built, installed and checked on the OPPO CPH1907 and on MuMu Player (Android 15); both behave as
