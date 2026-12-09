@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wireless debug</string>
+    <string name="guide_title">Developer options is off</string>
+    <string name="guide_body">Wireless debugging lives inside Developer options, which is hidden on this device until you turn it on.</string>
+    <string name="guide_step_1">Open <b>About phone</b> in Settings.</string>
+    <string name="guide_step_2">Tap <b>Build number</b> 7 times. On some phones it is under <b>Version</b> or <b>Software information</b>.</string>
+    <string name="guide_step_3">Enter your PIN if asked, then press Back to return here.</string>
+    <string name="guide_button">Open About phone</string>
+    <string name="guide_hint">This screen moves on to Wireless debugging by itself once Developer options is on.</string>
+
+    <color name="icon_background">#263238</color>
+    <color name="accent">#3DDC84</color>
+    <color name="card">#0F000000</color>
+</resources>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingLeft="28dp"
+        android:paddingTop="40dp"
+        android:paddingRight="28dp"
+        android:paddingBottom="28dp">
+
+        <LinearLayout
+            android:layout_width="@dimen/guide_width"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:background="@drawable/badge"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_launcher_foreground" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/guide_title"
+                android:textColor="?android:attr/textColorPrimary"
+                android:textSize="26sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:lineSpacingMultiplier="1.15"
+                android:text="@string/guide_body"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:background="@drawable/card"
+                android:orientation="vertical"
+                android:paddingLeft="18dp"
+                android:paddingTop="6dp"
+                android:paddingRight="18dp"
+                android:paddingBottom="6dp">
+
+                <LinearLayout style="@style/Step">
+                    <TextView style="@style/StepNumber" android:text="1" />
+                    <TextView style="@style/StepText" android:text="@string/guide_step_1" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Step">
+                    <TextView style="@style/StepNumber" android:text="2" />
+                    <TextView style="@style/StepText" android:text="@string/guide_step_2" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Step">
+                    <TextView style="@style/StepNumber" android:text="3" />
+                    <TextView style="@style/StepText" android:text="@string/guide_step_3" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/open_about"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="28dp"
+                android:background="@drawable/button"
+                android:stateListAnimator="@null"
+                android:text="@string/guide_button"
+                android:textAllCaps="false"
+                android:textColor="#0B2A18"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_horizontal"
+                android:text="@string/guide_hint"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

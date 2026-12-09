@@ -1,0 +1,21 @@
+// Versions match what already builds on this machine (Godot 4.7.2's Android build template).
+plugins {
+    id 'com.android.application' version '8.6.1'
+}
+
+android {
+    namespace 'dev.local.wirelessdebug'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'dev.local.wirelessdebug'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

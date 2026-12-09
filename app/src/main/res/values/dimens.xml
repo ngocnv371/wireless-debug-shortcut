@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- -1 is match_parent: the guide's column fills a phone and is capped on wide screens. -->
+    <item name="guide_width" format="integer" type="dimen">-1</item>
+</resources>
