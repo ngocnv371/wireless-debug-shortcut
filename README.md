@@ -119,8 +119,17 @@ adb logcat -s WirelessDebugShortcut
 - `raw/`: the plain 1080x1920 captures the screenshots are built from (MuMu, Android 15).
 
 `python store/make.py` draws them again with headless Edge after a caption or capture changes.
-The Wireless debugging capture shows the switch off; a capture with it on (pairing code and port
-visible) would sell slide 1 better.
+`store/listing.md` is the listing text and the answers for the Play Console's forms.
+
+## Web pages
+
+`site/` is a small home page and the privacy policy. The Pages workflow
+(`.github/workflows/pages.yml`) publishes it on every push to `master` that touches it:
+
+- https://ngocnv371.github.io/wireless-debug-shortcut/
+- https://ngocnv371.github.io/wireless-debug-shortcut/privacy.html
+
+One-time setup on GitHub: **Settings > Pages > Source: GitHub Actions**.
 
 ## Status
 

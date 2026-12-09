@@ -143,8 +143,8 @@ def pages():
 
     shots = STORE / "screenshots"
     yield shots / "phone-1-one-tap.png", 1080, 1920, page(1080, 1920, PHONE_CSS, device_slide(
-        "One tap to<br>Wireless debugging", "Skip the trip through Settings and Developer options.",
-        "wireless-off.png"))
+        "One tap to<br>Wireless debugging", "Your IP address, port and pairing code, without the trip through Settings.",
+        "wireless-on.png"))
     yield shots / "phone-2-the-long-way.png", 1080, 1920, page(1080, 1920, PATH_CSS, PATH_BODY)
     yield shots / "phone-3-guide.png", 1080, 1920, page(1080, 1920, PHONE_CSS, device_slide(
         "Developer options off?<br>It shows you how", "Turn it on once and the shortcut carries on by itself.",
