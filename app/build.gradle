@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace 'dev.local.wirelessdebug'
+    namespace 'vn.aitechx.wirelessdebug'
     compileSdk 36
 
     defaultConfig {
-        applicationId 'dev.local.wirelessdebug'
+        applicationId 'vn.aitechx.wirelessdebug'
         minSdk 24
         targetSdk 36
         versionCode 1

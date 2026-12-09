@@ -1,4 +1,4 @@
-package dev.local.wirelessdebug;
+package vn.aitechx.wirelessdebug;
 
 import android.app.Activity;
 import android.content.Intent;
