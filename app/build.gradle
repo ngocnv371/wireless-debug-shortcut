@@ -3,6 +3,12 @@ plugins {
     id 'com.android.application' version '8.6.1'
 }
 
+// The upload key for release builds comes from the environment (see build.cmd), never the repo.
+def uploadKeystore = System.getenv('WIRELESS_DEBUG_KEYSTORE_PATH') ?: 'D:/keys/wireless-debug-android-upload-key.jks'
+def uploadAlias = System.getenv('WIRELESS_DEBUG_KEYSTORE_ALIAS')
+def uploadPassword = System.getenv('WIRELESS_DEBUG_KEYSTORE_PASSWORD')
+def haveUploadKey = uploadAlias && uploadPassword && file(uploadKeystore).isFile()
+
 android {
     namespace 'vn.aitechx.wirelessdebug'
     compileSdk 36
@@ -13,6 +19,25 @@ android {
         targetSdk 36
         versionCode 1
         versionName '1.0'
+    }
+    signingConfigs {
+        if (haveUploadKey) {
+            release {
+                storeFile file(uploadKeystore)
+                storePassword uploadPassword
+                keyAlias uploadAlias
+                // A PKCS12 keystore has one password for the store and its keys.
+                keyPassword uploadPassword
+            }
+        }
+    }
+    buildTypes {
+        release {
+            // Without the key the release build still works, unsigned.
+            if (haveUploadKey) {
+                signingConfig signingConfigs.release
+            }
+        }
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17

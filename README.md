@@ -20,6 +20,24 @@ This writes `app\build\outputs\apk\debug\app-debug.apk` (debug-signed, about 11 
 `D:\installed\jdk-23.0.2` and `%LOCALAPPDATA%\Android` when they are not set. Needs SDK platform
 36; AGP 8.6.1, Gradle 8.11.1.
 
+### Release build (Google Play)
+
+```
+build.cmd release
+```
+
+This writes `app\build\outputs\bundle\release\app-release.aab` (what Play takes) and
+`app\build\outputs\apk\release\app-release.apk`, both signed with the upload key. The key is named
+in the environment, so neither the keystore nor its password is ever in the repo:
+
+| Variable | Value |
+|---|---|
+| `WIRELESS_DEBUG_KEYSTORE_ALIAS` | The key's alias |
+| `WIRELESS_DEBUG_KEYSTORE_PASSWORD` | The keystore's password |
+| `WIRELESS_DEBUG_KEYSTORE_PATH` | The keystore file; when not set, `D:\keys\wireless-debug-android-upload-key.jks` |
+
+Keep a backup of the keystore and its password: Play accepts updates only from this key.
+
 ## Install
 
 With the phone connected over adb (`<port>` is the one the Wireless debugging screen shows):
